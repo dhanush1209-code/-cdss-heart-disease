@@ -1,0 +1,5 @@
+,n,Mean risk,Age,Male %,Asymptomatic chest pain %,Exercise angina %,ST depression,Max HR
+False negatives,8.0,0.23,51.75,62.5,25.0,0.0,0.01,153.38
+True positives,94.0,0.8,55.23,93.62,78.72,65.96,1.3,123.08
+False positives,24.0,0.64,57.21,87.5,58.33,4.17,0.78,134.19
+True negatives,58.0,0.19,48.57,68.97,10.34,8.62,0.18,152.12

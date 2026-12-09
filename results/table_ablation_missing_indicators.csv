@@ -1,0 +1,3 @@
+Missing indicators,Pooled CV ROC-AUC,Mean unseen-hospital ROC-AUC,AUC Cleveland,AUC Hungary,AUC Switzerland,AUC VA Long Beach
+False,0.888,0.814,0.851,0.892,0.777,0.735
+True,0.888,0.779,0.882,0.866,0.647,0.722

@@ -1,0 +1,5 @@
+Model,Candidates,CV ROC-AUC (mean),CV ROC-AUC (sd),Search time (s),Best parameters
+Naive Bayes,26,0.8869423299775605,0.015390387762127807,15.891571760177612,"{'var_smoothing': np.float64(0.1), 'sampler': 'passthrough'}"
+KNN,160,0.8879026699487402,0.024088854178147906,6.616726875305176,"{'n_neighbors': 21, 'p': 1, 'weights': 'uniform', 'sampler': 'passthrough'}"
+SVM,32,0.8847634148447157,0.028724452371981964,4.431575059890747,"{'C': 10, 'gamma': 0.01, 'kernel': 'rbf', 'sampler': 'passthrough'}"
+MLP,12,0.8835948534051514,0.02742596271823668,22.633319854736328,"{'dropout': 0.2, 'hidden': (32,), 'lr': 0.001, 'weight_decay': 0.001}"

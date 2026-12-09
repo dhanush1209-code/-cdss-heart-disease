@@ -1,0 +1,17 @@
+Held-out hospital,Model,n,Prevalence,ROC-AUC,Recall (Sensitivity),Specificity,Accuracy
+Cleveland,Naive Bayes,303,0.459,0.824,0.921,0.402,0.64
+Cleveland,KNN,303,0.459,0.851,0.906,0.561,0.719
+Cleveland,SVM,303,0.459,0.824,0.899,0.488,0.677
+Cleveland,MLP,303,0.459,0.809,0.899,0.451,0.657
+Hungary,Naive Bayes,294,0.361,0.861,0.83,0.771,0.793
+Hungary,KNN,294,0.361,0.892,0.887,0.718,0.779
+Hungary,SVM,294,0.361,0.867,0.868,0.729,0.779
+Hungary,MLP,294,0.361,0.887,0.887,0.734,0.789
+Switzerland,Naive Bayes,123,0.935,0.79,0.887,0.5,0.862
+Switzerland,KNN,123,0.935,0.777,0.904,0.375,0.87
+Switzerland,SVM,123,0.935,0.755,0.861,0.5,0.837
+Switzerland,MLP,123,0.935,0.748,0.878,0.5,0.854
+VA Long Beach,Naive Bayes,200,0.745,0.735,0.906,0.373,0.77
+VA Long Beach,KNN,200,0.745,0.735,0.893,0.314,0.745
+VA Long Beach,SVM,200,0.745,0.734,0.899,0.373,0.765
+VA Long Beach,MLP,200,0.745,0.73,0.933,0.294,0.77

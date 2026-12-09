@@ -1,0 +1,6 @@
+site,Patients,Disease,Prevalence,Mean_age,Male_pct
+Cleveland,303.0,139.0,45.9,54.4,68.0
+Hungary,294.0,106.0,36.1,47.8,72.4
+Switzerland,123.0,115.0,93.5,55.3,91.9
+VA Long Beach,200.0,149.0,74.5,59.4,97.0
+Total,920.0,509.0,55.3,53.5,78.9
