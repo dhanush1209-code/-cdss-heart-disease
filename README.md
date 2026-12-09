@@ -4,7 +4,7 @@ Code for the Module 2215 (Artificial Intelligence and Machine Learning) assignme
 
 ## Dataset
 **UCI Heart Disease** (Janosi, Steinbrunn, Pfisterer and Detrano, 1988), https://doi.org/10.24432/C52P4X, licence CC BY 4.0.
-The four "processed" files (Cleveland, Hungarian, Switzerland, VA Long Beach; 920 patients, 13 features) are in `data/raw/`. To download them again:
+The four "processed" files (Cleveland, Hungarian, Switzerland, VA Long Beach; 920 patients, 13 features) are in `data/raw/`. If they are missing, the notebook downloads them automatically from the UCI repository on its first run. To download them by hand:
 
 ```bash
 for s in cleveland hungarian switzerland va; do
@@ -14,7 +14,7 @@ done
 ```
 
 ## How to run
-Requires Python 3.10 or newer. A GPU is not needed; the whole notebook runs on a CPU in about 10–15 minutes.
+Requires Python 3.10 or newer. A GPU is not needed; the whole notebook runs on a laptop CPU in about 4 minutes.
 
 ```bash
 pip install -r requirements.txt
@@ -33,9 +33,11 @@ All random seeds are fixed (`SEED = 42`), so a re-run reproduces the reported re
 ## Project structure
 | Path | Contents |
 |---|---|
+| `data/raw/` | The four UCI Heart Disease files (downloaded automatically if absent) |
 | `src/cdss.py` | Data loading and cleaning, leakage-safe preprocessing, scikit-learn-compatible PyTorch MLP, clinical metrics |
+| `src/architecture_drawio.py` | Generates the editable system-architecture diagram `figures/architecture.drawio` (Figure 1) |
 | `notebooks/CDSS_Heart_Disease.ipynb` | Full pipeline: EDA → tuning → evaluation → robustness → SHAP → CDSS report |
-| `figures/` | Every figure used in the report (PNG, 200 dpi) |
+| `figures/` | Every figure used in the report (PNG), the draw.io source of Figure 1, and screenshots of the notebook run (`figures/screenshots/`) |
 | `results/` | Every results table (CSV) and the saved model (`cdss_model.joblib`) |
 
 ## Pipeline summary

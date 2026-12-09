@@ -52,12 +52,22 @@ def set_seed(seed: int = SEED) -> None:
 
 
 # ----------------------------------------------------------------------------- data
+UCI_URL = "https://archive.ics.uci.edu/ml/machine-learning-databases/heart-disease/processed.{}.data"
+
+
 def load_raw(data_dir: str | Path) -> pd.DataFrame:
-    """Load the four UCI 'processed' files into one DataFrame with a `site` column."""
+    """Load the four UCI 'processed' files into one DataFrame with a `site` column.
+    Any file not yet in data_dir is downloaded from the UCI repository first."""
+    from urllib.request import urlretrieve
+    data_dir = Path(data_dir)
+    data_dir.mkdir(parents=True, exist_ok=True)
     frames = []
     for key, name in SITES.items():
-        df = pd.read_csv(Path(data_dir) / f"processed.{key}.data", header=None,
-                         names=COLUMNS, na_values="?")
+        path = data_dir / f"processed.{key}.data"
+        if not path.exists():
+            print(f"Downloading {path.name} from the UCI repository ...")
+            urlretrieve(UCI_URL.format(key), path)
+        df = pd.read_csv(path, header=None, names=COLUMNS, na_values="?")
         df["site"] = name
         frames.append(df)
     return pd.concat(frames, ignore_index=True)
