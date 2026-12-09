@@ -1,0 +1,15 @@
+# University material, report drafts and local outputs: not part of the code repository
+input/
+report/
+deliverables/
+*.docx
+*.pdf
+
+# Python / Jupyter clutter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Superseded files
+figures/fig00_architecture_matplotlib_old.png
+src/architecture_diagram.py

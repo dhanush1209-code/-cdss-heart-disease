@@ -40,7 +40,7 @@ FEATURE_LABELS = {
     "fbs": "Fasting blood sugar > 120", "restecg": "Resting ECG",
     "thalach": "Max heart rate (bpm)", "exang": "Exercise-induced angina",
     "oldpeak": "ST depression (oldpeak)", "slope": "ST slope",
-    "ca": "Major vessels (fluoroscopy)", "thal": "Thalassemia test",
+    "ca": "Major vessels (fluoroscopy)", "thal": "Thallium stress test",
 }
 
 

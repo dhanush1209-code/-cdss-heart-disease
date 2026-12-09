@@ -14,7 +14,7 @@ done
 ```
 
 ## How to run
-Requires Python 3.10 or newer. A GPU is not needed; the whole notebook runs on a laptop CPU in about 4 minutes.
+Requires Python 3.10 or newer. A GPU is not needed; the whole notebook runs on a laptop CPU in about 4–6 minutes.
 
 ```bash
 pip install -r requirements.txt
